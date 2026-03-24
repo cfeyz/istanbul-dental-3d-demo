@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Istanbul Dental Center - The World Is Worth Smiling For</title>
+  <meta name="description" content="World-class dental tourism in Istanbul. Implants, whitening, smile design. International patients welcome.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Fixed 3D Canvas -->
+  <canvas id="scene-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav id="main-nav">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-mark">✦</span>
+        <span class="logo-text">Istanbul Dental Center</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#contact" class="nav-cta">Book Free Consultation</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Scroll Container -->
+  <div id="scroll-container">
+
+    <!-- ACT 1: HERO (0% - 28% scroll) -->
+    <section class="act act-1" id="hero">
+      <div class="act-content hero-content">
+        <div class="hero-badge">🌍 Istanbul, Turkey · Est. 2010</div>
+        <h1 class="hero-title">
+          <span class="title-line">Istanbul</span>
+          <span class="title-line accent">Dental</span>
+          <span class="title-line">Center</span>
+        </h1>
+        <p class="hero-subtitle">"The World Is Worth Smiling For"</p>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">15,000+</span><span class="stat-label">Happy Patients</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">40+</span><span class="stat-label">Countries</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">95%</span><span class="stat-label">Success Rate</span></div>
+        </div>
+        <div class="scroll-indicator">
+          <span>Scroll to explore</span>
+          <div class="scroll-arrow"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT 2: SERVICES (30% - 68% scroll) -->
+    <section class="act act-2" id="services">
+      <div class="act-content services-content">
+        <div class="section-label">Our Treatments</div>
+        <h2 class="section-title">World-Class <span class="accent-text">Dental Care</span></h2>
+        <div class="service-cards">
+          <div class="service-card" data-service="implant">
+            <div class="card-icon">
+              <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="30" cy="20" r="12" stroke="#1a6bb5" stroke-width="2.5"/>
+                <rect x="26" y="32" width="8" height="20" rx="4" stroke="#1a6bb5" stroke-width="2.5"/>
+                <line x1="22" y1="40" x2="38" y2="40" stroke="#2ecc71" stroke-width="2"/>
+                <line x1="22" y1="46" x2="38" y2="46" stroke="#2ecc71" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3>Dental Implants</h3>
+            <p>Permanent, natural-looking implants using premium titanium. Full restoration in one visit.</p>
+            <div class="card-price">From <strong>£350</strong> per implant</div>
+          </div>
+
+          <div class="service-card featured" data-service="whitening">
+            <div class="card-badge">Most Popular</div>
+            <div class="card-icon">
+              <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 22 Q30 10 50 22 L45 45 Q30 55 15 45 Z" stroke="#1a6bb5" stroke-width="2.5" fill="none"/>
+                <path d="M18 28 Q30 20 42 28 L40 42 Q30 48 20 42 Z" fill="#2ecc71" opacity="0.2"/>
+                <line x1="24" y1="30" x2="24" y2="44" stroke="white" stroke-width="1.5" opacity="0.7"/>
+                <line x1="30" y1="28" x2="30" y2="46" stroke="white" stroke-width="1.5" opacity="0.7"/>
+                <line x1="36" y1="30" x2="36" y2="44" stroke="white" stroke-width="1.5" opacity="0.7"/>
+              </svg>
+            </div>
+            <h3>Teeth Whitening</h3>
+            <p>Hollywood Smile in 2 hours. Professional laser whitening up to 12 shades brighter.</p>
+            <div class="card-price">From <strong>£120</strong></div>
+          </div>
+
+          <div class="service-card" data-service="smile">
+            <div class="card-icon">
+              <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="30" cy="30" r="20" stroke="#1a6bb5" stroke-width="2.5"/>
+                <path d="M20 35 Q30 45 40 35" stroke="#2ecc71" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="22" cy="25" r="2" fill="#1a6bb5"/>
+                <circle cx="38" cy="25" r="2" fill="#1a6bb5"/>
+              </svg>
+            </div>
+            <h3>Smile Design</h3>
+            <p>Digital smile planning with porcelain veneers. Custom-crafted for your facial features.</p>
+            <div class="card-price">From <strong>£200</strong> per veneer</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT 2b: WHY US (continuation) -->
+    <section class="act act-2b" id="why-us">
+      <div class="act-content why-content">
+        <div class="section-label">Why Istanbul?</div>
+        <h2 class="section-title">Premium Care at <span class="accent-text">Fraction of the Cost</span></h2>
+        <div class="why-grid">
+          <div class="why-item">
+            <div class="why-icon">✈️</div>
+            <h4>Free Airport Transfer</h4>
+            <p>VIP pickup from Istanbul Airport included with every package</p>
+          </div>
+          <div class="why-item">
+            <div class="why-icon">🏨</div>
+            <h4>Hotel Partnership</h4>
+            <p>5-star hotel rates negotiated exclusively for our patients</p>
+          </div>
+          <div class="why-item">
+            <div class="why-icon">🎓</div>
+            <h4>Expert Surgeons</h4>
+            <p>Board-certified specialists with 15+ years international experience</p>
+          </div>
+          <div class="why-item">
+            <div class="why-icon">🛡️</div>
+            <h4>5-Year Guarantee</h4>
+            <p>All implant and veneer work backed by our 5-year quality guarantee</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT 3: CTA (72% - 100% scroll) -->
+    <section class="act act-3" id="cta">
+      <div class="act-content cta-content">
+        <div class="cta-glow-ring"></div>
+        <div class="section-label">Start Your Journey</div>
+        <h2 class="cta-title">Your Perfect Smile<br><span class="accent-text">Awaits in Istanbul</span></h2>
+        <p class="cta-subtitle">Join 15,000+ international patients who chose Istanbul Dental Center.<br>Free consultation · No obligation · Results guaranteed.</p>
+        <div class="cta-actions">
+          <a href="#contact" class="cta-button primary">Book Free Consultation</a>
+          <a href="https://wa.me/905001234567" class="cta-button secondary" target="_blank">💬 WhatsApp Us</a>
+        </div>
+        <div class="trust-badges">
+          <span>🇬🇧 UK Patients Welcome</span>
+          <span>🇩🇪 Deutsche Patienten</span>
+          <span>🇫🇷 Patients Français</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section">
+      <div class="contact-inner">
+        <div class="contact-info">
+          <h2>Book Your Free<br><span class="accent-text">Consultation</span></h2>
+          <p>Our international patient coordinators speak English, German, and French. We'll design your complete treatment plan and travel package — for free.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <span>Şişli, Istanbul, Turkey</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📧</span>
+              <span>info@istanbuldentalcenter.com</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📞</span>
+              <span>+90 500 123 45 67</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form id="lead-form">
+            <div class="form-row">
+              <input type="text" name="name" placeholder="Full Name" required>
+              <input type="email" name="email" placeholder="Email Address" required>
+            </div>
+            <div class="form-row">
+              <input type="tel" name="phone" placeholder="Phone / WhatsApp" required>
+              <select name="country">
+                <option value="">Country</option>
+                <option value="UK">United Kingdom</option>
+                <option value="DE">Germany</option>
+                <option value="FR">France</option>
+                <option value="NL">Netherlands</option>
+                <option value="US">United States</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <select name="treatment">
+              <option value="">Treatment of Interest</option>
+              <option value="implants">Dental Implants</option>
+              <option value="whitening">Teeth Whitening / Hollywood Smile</option>
+              <option value="veneers">Porcelain Veneers / Smile Design</option>
+              <option value="allonx">All-on-4 / All-on-6</option>
+              <option value="other">Other / Not Sure</option>
+            </select>
+            <textarea name="message" placeholder="Tell us about your dental goals (optional)" rows="3"></textarea>
+            <button type="submit" class="submit-btn">
+              <span>Send My Free Consultation Request</span>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+            <p class="form-note">✓ Free & No Obligation &nbsp;·&nbsp; ✓ Reply within 2 hours &nbsp;·&nbsp; ✓ 100% Confidential</p>
+          </form>
+          <div id="form-success" class="form-success" style="display:none">
+            <div class="success-icon">✦</div>
+            <h3>Thank You!</h3>
+            <p>We'll contact you within 2 hours with your personalised treatment plan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <span class="logo-mark">✦</span>
+          <span>Istanbul Dental Center</span>
+        </div>
+        <p class="footer-tagline">"The World Is Worth Smiling For"</p>
+        <p class="footer-copy">© 2025 Istanbul Dental Center · Şişli, Istanbul · All rights reserved</p>
+      </div>
+    </footer>
+
+  </div><!-- /scroll-container -->
+
+  <script type="module" src="js/scene.js"></script>
+</body>
+</html>
